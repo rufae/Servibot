@@ -35,7 +35,7 @@ pydub==0.25.1
 sentence-transformers==2.3.1
 
 # File Generation
-reportlab==4.0.9
+reportlab==5.1.3
 openpyxl==3.1.2
 
 # HTTP Requests
